@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "shallow": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [5.22, 53.42],
+          [5.35, 53.45],
+          [5.50, 53.48],
+          [5.64, 53.45]
+        ]
+      }
+    }
+  ]
+}
